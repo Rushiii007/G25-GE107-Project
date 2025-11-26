@@ -1,3 +1,13 @@
+*Smart Animal Intrusion Detection and Deterrent System (Indoor Prototype)*
+
+_Team members_
+
+Kushagra Gupta – 2024MCB1299
+Mayank Kumar – 2024MCB1304
+Rushi Limbachiya – 2024MCB1301
+Manish Kumar Chatakunda – 2024MCB1302
+Saurabh Sharma – 2024MCB1311
+
 1. Introduction to the Problem
  
 Animal intrusions into farm lands lead to serious agricultural losses and interfere with farming activities.
